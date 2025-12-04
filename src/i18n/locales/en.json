@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "features": "Features",
+    "services": "Services",
+    "about": "About",
+    "status": "Status",
+    "panel": "Open Panel",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "badge": "100% Free Hosting Forever",
+    "title": "Host Your",
+    "titleHighlight": "Discord Bots",
+    "titleEnd": "& Websites For Free",
+    "subtitle": "Premium hosting services at zero cost. Deploy Discord bots, game servers, and websites with lightning-fast performance.",
+    "ctaMain": "Start Hosting Now",
+    "ctaSecondary": "View Documentation",
+    "uptime": "99.9% Uptime",
+    "support": "24/7 Support",
+    "noCard": "No Credit Card Required"
+  },
+  "features": {
+    "badge": "Core Capabilities",
+    "title": "Everything You Need,",
+    "titleHighlight": "Absolutely Free",
+    "subtitle": "Professional hosting features without the premium price tag",
+    "discordBot": {
+      "title": "Discord Bot Hosting",
+      "description": "Host your Discord bots with 24/7 uptime. Automatic restarts, logging, and easy deployment."
+    },
+    "gameServer": {
+      "title": "Game Server Hosting",
+      "description": "Deploy game servers instantly. Minecraft, CS:GO, and more with DDoS protection included."
+    },
+    "website": {
+      "title": "Website Hosting",
+      "description": "Fast, reliable web hosting with SSL certificates, CDN, and automatic backups."
+    },
+    "fast": {
+      "title": "Lightning Fast",
+      "description": "Powered by high-performance servers with SSD storage and optimized network routes."
+    },
+    "secure": {
+      "title": "Secure & Protected",
+      "description": "Enterprise-grade security with DDoS protection, SSL encryption, and regular updates."
+    },
+    "support": {
+      "title": "24/7 Support",
+      "description": "Our dedicated support team is always here to help you with any questions or issues."
+    }
+  },
+  "services": {
+    "badge": "Power & Performance",
+    "title": "Choose Your",
+    "titleHighlight": "Hosting Solution",
+    "subtitle": "All plans are completely free, forever. No hidden fees, no credit card required.",
+    "discordBot": {
+      "name": "Discord Bot",
+      "description": "Perfect for Discord developers",
+      "features": [
+        "24/7 Uptime Guarantee",
+        "Unlimited Bots",
+        "Automatic Restarts",
+        "Real-time Logs",
+        "Easy File Manager",
+        "Node.js & Python Support"
+      ]
+    },
+    "gameServer": {
+      "name": "Game Server",
+      "description": "Host your favorite games",
+      "features": [
+        "Multiple Game Support",
+        "DDoS Protection",
+        "Instant Setup",
+        "Custom Plugins",
+        "Auto Backups",
+        "FTP Access"
+      ]
+    },
+    "website": {
+      "name": "Website",
+      "description": "Fast & reliable web hosting",
+      "features": [
+        "Free SSL Certificate",
+        "Custom Domains",
+        "CDN Included",
+        "99.9% Uptime",
+        "Unlimited Bandwidth",
+        "PHP & MySQL Support"
+      ]
+    },
+    "free": "Free",
+    "getStarted": "Get Started",
+    "mostPopular": "Popular",
+    "perTier": "per community"
+  },
+  "footer": {
+    "description": "Free hosting for Discord bots, game servers, and websites. Professional quality, zero cost.",
+    "services": "Services",
+    "discordBot": "Discord Bot Hosting",
+    "gameServer": "Game Server Hosting",
+    "websiteHosting": "Website Hosting",
+    "resources": "Resources",
+    "documentation": "Documentation",
+    "api": "API Reference",
+    "statusPage": "Status Page",
+    "community": "Community",
+    "discord": "Discord Server",
+    "support": "Support",
+    "contact": "Contact Us",
+    "copyright": "© 2025 OpenBotHost. All rights reserved. Built with ❤️ for the community."
+  }
+}

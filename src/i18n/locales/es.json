@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "features": "Características",
+    "services": "Servicios",
+    "about": "Acerca de",
+    "status": "Estado",
+    "panel": "Panel Abierto",
+    "getStarted": "Comenzar"
+  },
+  "hero": {
+    "badge": "100% Alojamiento Gratuito Para Siempre",
+    "title": "Aloja Tus",
+    "titleHighlight": "Bots de Discord",
+    "titleEnd": "y Sitios Web Gratis",
+    "subtitle": "Servicios de alojamiento premium sin costo alguno. Despliega bots de Discord, servidores de juegos y sitios web con rendimiento ultrarrápido.",
+    "ctaMain": "Comenzar a Alojar Ahora",
+    "ctaSecondary": "Ver Documentación",
+    "uptime": "99.9% Tiempo Activo",
+    "support": "Soporte 24/7",
+    "noCard": "No Se Requiere Tarjeta de Crédito"
+  },
+  "features": {
+    "title": "Todo Lo Que Necesitas,",
+    "titleHighlight": "Absolutamente Gratis",
+    "subtitle": "Funciones de alojamiento profesional sin el precio premium",
+    "discordBot": {
+      "title": "Alojamiento de Bots de Discord",
+      "description": "Aloja tus bots de Discord con disponibilidad 24/7. Reinicios automáticos, registro y despliegue fácil."
+    },
+    "gameServer": {
+      "title": "Alojamiento de Servidores de Juegos",
+      "description": "Despliega servidores de juegos al instante. Minecraft, CS:GO y más con protección DDoS incluida."
+    },
+    "website": {
+      "title": "Alojamiento Web",
+      "description": "Alojamiento web rápido y confiable con certificados SSL, CDN y copias de seguridad automáticas."
+    },
+    "fast": {
+      "title": "Ultrarrápido",
+      "description": "Impulsado por servidores de alto rendimiento con almacenamiento SSD y rutas de red optimizadas."
+    },
+    "secure": {
+      "title": "Seguro y Protegido",
+      "description": "Seguridad de nivel empresarial con protección DDoS, cifrado SSL y actualizaciones regulares."
+    },
+    "support": {
+      "title": "Soporte 24/7",
+      "description": "Nuestro equipo de soporte dedicado está siempre aquí para ayudarte con cualquier pregunta o problema."
+    }
+  },
+  "services": {
+    "title": "Elige Tu",
+    "titleHighlight": "Solución de Alojamiento",
+    "subtitle": "Todos los planes son completamente gratuitos, para siempre. Sin tarifas ocultas, no se requiere tarjeta de crédito.",
+    "discordBot": {
+      "name": "Bot de Discord",
+      "description": "Perfecto para desarrolladores de Discord",
+      "features": [
+        "Garantía de Tiempo Activo 24/7",
+        "Bots Ilimitados",
+        "Reinicios Automáticos",
+        "Registros en Tiempo Real",
+        "Gestor de Archivos Fácil",
+        "Soporte Node.js y Python"
+      ]
+    },
+    "gameServer": {
+      "name": "Servidor de Juegos",
+      "description": "Aloja tus juegos favoritos",
+      "features": [
+        "Soporte para Múltiples Juegos",
+        "Protección DDoS",
+        "Configuración Instantánea",
+        "Plugins Personalizados",
+        "Copias de Seguridad Automáticas",
+        "Acceso FTP"
+      ]
+    },
+    "website": {
+      "name": "Sitio Web",
+      "description": "Alojamiento web rápido y confiable",
+      "features": [
+        "Certificado SSL Gratis",
+        "Dominios Personalizados",
+        "CDN Incluido",
+        "99.9% Tiempo Activo",
+        "Ancho de Banda Ilimitado",
+        "Soporte PHP y MySQL"
+      ]
+    },
+    "free": "Gratis",
+    "getStarted": "Comenzar"
+  },
+  "footer": {
+    "description": "Alojamiento gratuito para bots de Discord, servidores de juegos y sitios web. Calidad profesional, costo cero.",
+    "services": "Servicios",
+    "discordBot": "Alojamiento de Bots de Discord",
+    "gameServer": "Alojamiento de Servidores de Juegos",
+    "websiteHosting": "Alojamiento Web",
+    "resources": "Recursos",
+    "documentation": "Documentación",
+    "api": "Referencia de API",
+    "statusPage": "Página de Estado",
+    "community": "Comunidad",
+    "discord": "Servidor de Discord",
+    "support": "Soporte",
+    "contact": "Contáctanos",
+    "copyright": "© 2024 OpenBotHost. Todos los derechos reservados. Hecho con ❤️ para la comunidad."
+  }
+}

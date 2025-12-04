@@ -1,0 +1,4 @@
+project_id = "igrtzzqqslrvketqvwtk"
+
+[functions.discord-join-server]
+verify_jwt = true
